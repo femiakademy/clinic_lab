@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "u_instructor",
+      "email": "instructor@clinic.local",
+      "password": "password123",
+      "role": "instructor"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p_001",
+      "fullName": "Amina Yusuf",
+      "dob": "1990-04-12",
+      "phone": "555-0101",
+      "email": "amina@example.com"
+    },
+    {
+      "id": "p_002",
+      "fullName": "Daniel Brooks",
+      "dob": "1984-11-03",
+      "phone": "555-0102",
+      "email": "daniel@example.com"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a_001",
+      "patientId": "p_001",
+      "patientName": "Amina Yusuf",
+      "startsAt": "2026-02-25T23:51:12.589713Z",
+      "reason": "Consultation"
+    }
+  ]
+}
